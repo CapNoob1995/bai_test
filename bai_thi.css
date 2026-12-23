@@ -105,6 +105,19 @@
       trong khối đó phải có cỡ chữ gấp 2 lần cỡ chữ của khối "stat".
    b) Khối có class "bar": chiều rộng bằng 50% chiều rộng màn hình,
       chiều cao bằng 10% chiều cao màn hình, nền màu tím #9b59b6. */
+.stat {
+  font-size: 20px;
+}
+
+.stat .num {
+  font-size: 2em;
+}
+
+.bar {
+  width: 50vw;
+  height: 10vh;
+  background-color: #9b59b6;
+}
 
 
 /* ---------------------------------------------------------------------
